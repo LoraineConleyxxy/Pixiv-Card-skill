@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Keep this repository as a reusable skill package, not a private card dump.
+*.png
+*.webp
+*.jpg
+*.jpeg
+*.gif
+*.txt
+*.epub
+更新v*/
+dist/
+build/
